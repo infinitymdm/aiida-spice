@@ -24,8 +24,8 @@ pip install aiida-spice
 sudo apt install ngspice
 ```
 
-[ci-badge]: https://github.com/infinitymdm/aiida-spice/workflows/ci/badge.svg
-[ci-link]: https://github.com/infinitymdm/aiida-spice/actions
+[ci-badge]: https://github.com/infinitymdm/aiida-spice/workflows/ci/badge.svg?branch=main
+[ci-link]: https://github.com/infinitymdm/aiida-spice/actions/workflows/ci.yml
 [docs-badge]: https://readthedocs.org/projects/aiida-spice/badge
 [docs-link]: http://aiida-spice.readthedocs.io/
 [pypi-badge]: https://badge.fury.io/py/aiida-spice.svg
